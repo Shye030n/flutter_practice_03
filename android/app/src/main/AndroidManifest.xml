@@ -1,8 +1,13 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!--  웹 뷰를 실행할 때 인터넷을 사용해야 하니 인터넷 권한 추가  -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
     <application
         android:label="flutter_blog_web_application"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
+        <!--    http 프로토콜 허용    -->
+        android:usesCleartextTraffic="ture">
         <activity
             android:name=".MainActivity"
             android:exported="true"
